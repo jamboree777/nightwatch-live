@@ -1,0 +1,10 @@
+{
+	"id": "nightwatch-live",
+	"name": "NightWatch Live",
+	"version": "0.1.0",
+	"minAppVersion": "1.5.0",
+	"description": "Read-only live token intelligence from NightWatch. Fetch and refresh per-token knowledge-graph notes into your own vault, preserving your own prose.",
+	"author": "NightWatch / Thusus",
+	"authorUrl": "https://nightwatch-v1-frontend.onrender.com",
+	"isDesktopOnly": false
+}

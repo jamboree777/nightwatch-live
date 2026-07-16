@@ -1,0 +1,31 @@
+{
+	"name": "nightwatch-live",
+	"version": "0.1.0",
+	"description": "Read-only live token intelligence from NightWatch inside your own Obsidian vault.",
+	"main": "main.js",
+	"type": "module",
+	"scripts": {
+		"dev": "node esbuild.config.mjs",
+		"build": "tsc -noEmit -skipLibCheck && node esbuild.config.mjs production",
+		"typecheck": "tsc -noEmit -skipLibCheck",
+		"test": "node --import tsx --test test/*.test.ts",
+		"version": "node version-bump.mjs && git add manifest.json versions.json"
+	},
+	"keywords": [
+		"obsidian",
+		"obsidian-plugin",
+		"nightwatch",
+		"crypto",
+		"knowledge-graph"
+	],
+	"author": "NightWatch / Thusus",
+	"license": "MIT",
+	"devDependencies": {
+		"@types/node": "^22.15.17",
+		"builtin-modules": "^3.3.0",
+		"esbuild": "0.25.5",
+		"obsidian": "latest",
+		"tsx": "^4.19.2",
+		"typescript": "^5.8.3"
+	}
+}

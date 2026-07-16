@@ -1,0 +1,14 @@
+# build output
+main.js
+main.js.map
+
+# deps
+node_modules/
+
+# system
+.DS_Store
+Thumbs.db
+
+# editor
+.vscode/
+*.log
